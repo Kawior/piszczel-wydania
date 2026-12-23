@@ -1,10 +1,10 @@
 {
-    "version": "0.3.0",
+    "version": "0.3.1",
     "files": [
         {
             "path": "client.jar",
-            "size": 440289,
-            "sha256": "dde830c478058bab84c6fb87d579ead28d2831c6fb6bdab41f4ae911f049ad55"
+            "size": 440653,
+            "sha256": "bd1fefd2081c99a7c674e88700a05120cb0c036f288b18a3d6acf02055d69775"
         },
         {
             "path": "common.jar",
